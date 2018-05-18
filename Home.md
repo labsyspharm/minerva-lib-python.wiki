@@ -1,1 +1,1 @@
-Welcome to the minerva-lib-python wiki!
+Check out the the documentation here: [at readthedocs](http://minerva-lib-python.readthedocs.io/)!
